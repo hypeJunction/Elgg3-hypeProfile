@@ -1,6 +1,5 @@
 {
     "name": "hypejunction/hypeprofile",
-    "version": "6.0.0",
     "type": "elgg-plugin",
     "description": "Extended profile functionalities for Elgg",
     "homepage": "https://github.com/hypeJunction/hypeprofile",
@@ -17,7 +16,7 @@
         }
     ],
     "extra": {
-        "installer-name": "hypeProfile"
+        "installer-name": "hypeprofile"
     },
     "require": {
         "composer/installers": "^2.0",
